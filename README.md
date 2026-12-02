@@ -6,13 +6,11 @@ Material de estudo e de prática sobre tabelas hash, para a disciplina de Estrut
 
 | Campo | Valor |
 |---|---|
-| Nome do grupo | [A definir] |
+| Nome do grupo | Marcus Vinicius |
 | Tema | Tabelas Hash |
 | Disciplina | Estrutura de Dados |
-| Instituição | [A definir] |
-| Professor | [A definir] |
-
-Os campos com `[A definir]` ficam assim até o grupo informar os nomes.
+| Instituição | IFRN |
+| Professor | André Almeida |
 
 ## Apresentação
 
